@@ -5,7 +5,7 @@ function sketch1(p) {
         p.createCanvas(400, 400).parent('sketch1');
         p.rectMode(p.CENTER);
         p.angleMode(p.DEGREES);
-    }
+    };
 
     p.draw = function draw() {
         p.background(220);
@@ -14,5 +14,5 @@ function sketch1(p) {
         p.rect(0, 0, 100, 50);
 
         angle++;
-    }
+    };
 }

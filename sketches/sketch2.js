@@ -52,7 +52,7 @@ function sketch2(p) {
                 elements[i][j] = new Element(i * size, j * size, size);
             }
         }
-    }
+    };
 
     p.draw = function draw() {
         p.background(200);
@@ -63,5 +63,5 @@ function sketch2(p) {
                 elements[i][j].display();
             }
         }
-    }
+    };
 }

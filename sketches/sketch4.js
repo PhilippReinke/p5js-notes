@@ -2,7 +2,7 @@ function sketch4(p) {
     let size = 20;
 
     p.setup = function setup() {
-        p.createCanvas(400, 400);
+        p.createCanvas(400, 400).parent('sketch4');
         p.angleMode(p.DEGREES);
         p.noStroke();
 
